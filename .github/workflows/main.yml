@@ -1,0 +1,14 @@
+name: Rishabh Mathur
+on: 
+    push:
+      branches: [ main ]
+
+jobs:
+   demo:
+     runs-on: ubutntu-latest
+
+     steps:
+        - name: Greetings
+          run : echo "Hello from Rishabh"
+       
+    
